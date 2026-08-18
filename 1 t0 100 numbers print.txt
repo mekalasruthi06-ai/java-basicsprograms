@@ -1,0 +1,17 @@
+public class Main
+{
+	public static void main(String[] args) {
+		System.out.println("enter a number 1:");
+		int st='A'/'A';
+		int en='d';
+		
+		for( int i=st; i<=en; i++)
+		{
+		    System.out.println(i);
+		   
+		}
+		
+	}
+}
+
+

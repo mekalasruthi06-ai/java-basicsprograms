@@ -1,0 +1,14 @@
+public class Main
+{
+	public static void main(String[] args) {
+	    char ch='A';
+	    if(ch=='a' || ch=='e' || ch=='o' || ch=='u' || ch=='i' || ch=='A' || ch=='E' ||ch=='O' ||ch=='I' ||ch=='U' )
+	    {
+	        System.out.println(ch+"\tvowel");
+	    }
+	    else
+	    {
+	        System.out.println("not a vowel");
+	    }
+	}  
+}
